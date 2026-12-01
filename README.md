@@ -23,6 +23,12 @@
 | **Quiz1.html** | Labelled name, city and PIN-code form fields |
 | **quiz2.html** | Semantic sections, anchor navigation, native audio and video controls |
 
+## Browser preview
+
+![Quiz 1 form](./screenshots/quiz-form.png)
+
+The Quiz 2 page references `Audio1.mp3`–`Audio6.mp3`, `Video1.mp4`–`Video6.mp4` and `img.svg`; those media files are not included, so its controls are empty until assets are supplied.
+
 ## Run
 
 No build tools or package installation required.
