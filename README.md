@@ -1,5 +1,11 @@
 <div align="center">
 
+<img src="./assets/quizes-banner.svg" alt="HTML Practice project banner" width="100%"/>
+
+</div>
+
+<div align="center">
+
 # HTML Practice
 
 **Small browser-markup exercises: forms, semantic structure and native media.**
