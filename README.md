@@ -1,28 +1,42 @@
-# HTML Practice — Forms, Audio & Video
+<div align="center">
 
-A small collection of HTML exercises created while practising core browser markup.
+# HTML Practice
+
+**Small browser-markup exercises: forms, semantic structure and native media.**
+
+[![HTML5](https://img.shields.io/badge/HTML5-markup-E34F26?logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML) [![Status](https://img.shields.io/badge/Project-learning_exercises-lightgrey)](#)
+
+<img src="https://skillicons.dev/icons?i=html" alt="HTML5" />
+
+</div>
 
 ## Exercises
 
-### User information form — `Quiz1.html`
-A basic form with labelled inputs for:
-- Name
-- City
-- PIN code
-
-### Native media elements — `quiz2.html`
-A simple page that demonstrates:
-- Semantic page sections: header, navigation, main and footer
-- Anchor navigation to page sections
-- Native HTML `<audio>` and `<video>` elements
-- Browser-provided media controls
+| File | Covers |
+|---|---|
+| **Quiz1.html** | Labelled name, city and PIN-code form fields |
+| **quiz2.html** | Semantic sections, anchor navigation, native audio and video controls |
 
 ## Run
 
-Open either HTML file directly in a browser. The second exercise references local audio and video assets; place the corresponding media files beside `quiz2.html` for those controls to load.
+No build tools or package installation required.
 
-## Technologies
+1. Clone or download this repository.
+2. Open **Quiz1.html** or **quiz2.html** in a browser.
+3. For the media exercise, place the referenced audio/video files beside **quiz2.html**.
 
-HTML5 · Native forms · Audio/video elements · Semantic markup
+~~~bash
+git clone https://github.com/AzmatSiddiqui18/Quizes.git
+cd Quizes
+~~~
 
-This repository is a learning exercise rather than a production application.
+## Files
+
+~~~text
+Quizes/
+├── Quiz1.html
+├── quiz2.html
+└── README.md
+~~~
+
+**Project type:** HTML learning exercises, not a production web application.
